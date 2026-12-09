@@ -1,0 +1,16 @@
+# Build output
+/build/
+/dist/
+
+# Runtime data created by the app (sample shop, receipts, logs)
+/data/
+
+# NetBeans per-user settings
+nbproject/private/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+*.iml
