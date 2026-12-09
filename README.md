@@ -67,7 +67,6 @@ src/pharmacy/
 │   └── StockAlertThread.java  background stock check
 └── ui/                        LoginFrame, MainFrame, MedicinePanel, SellPanel,
                                SymptomPanel, HistoryPanel, ClockThread, Style
-test/pharmacy/SelfTest.java    tests every feature (45 checks)
 ```
 
 ## Data files
@@ -78,7 +77,3 @@ data/users.txt       username,passwordHash,role
 data/sales.txt       invoice,time,customer,seller,payment,reference|item:price:qty|...
 data/receipts/       invoice-1.txt, invoice-2.txt, ...
 ```
-
-## Testing
-
-`test/pharmacy/SelfTest.java` checks every feature without opening a window: login, adding, updating and deleting medicines, input checks, selling, all payment methods, receipts, saving and reloading the files, the stock alert thread, and 6 threads selling at the same time. In NetBeans, right-click the file and choose **Run File**. The result should be `45 passed, 0 failed`.
